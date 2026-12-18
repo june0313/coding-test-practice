@@ -1,4 +1,4 @@
-package dev.jun.programmers.sql;
+package dev.jun.sql;
 
 import org.testcontainers.mysql.MySQLContainer;
 

@@ -1,5 +1,6 @@
 package dev.jun.programmers.sql;
 
+import dev.jun.sql.SqlTestSupport;
 import org.junit.jupiter.api.Test;
 
 import java.util.List;
