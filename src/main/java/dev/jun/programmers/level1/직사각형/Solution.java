@@ -1,4 +1,4 @@
-package dev.jun.programmers.level2.직사각형;
+package dev.jun.programmers.level1.직사각형;
 
 /**
  * 문제 설명
